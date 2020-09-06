@@ -7,12 +7,14 @@ Roxy is designed to be a drop-in replacement for Yuancon controllers, and should
 
 ## Why Roxy?
 
-Roxy provides additional features above the stock board, such as:
+Roxy provides additional features above the stock yuancon board, such as:
 * Accurate encoder -> analog input
 * Proper current-controlled RGB driver
 * HID-controllable button and RGB lights
 * Additional support for RGB strips (WS2812B currently)
 * Native support for EAC and Infinitas
+* Programmable debounce for switches
+* Remap any input to a keyboard button
 * ...And more! Firmware is in active development.
 
 ## For arcin too!
