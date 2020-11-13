@@ -20,3 +20,7 @@ Roxy provides additional features above the stock yuancon board, such as:
 ## For arcin too!
 
 All software features (aka, those not dependent on Roxy-specific hardware) are fully compatible with the arcin. Enjoy the additions!
+
+## Setup Information
+
+For information on how to hook up other vendor's devices to the Roxy, head over to [Devices](Devices.md).
