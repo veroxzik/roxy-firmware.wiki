@@ -23,4 +23,4 @@ All software features (aka, those not dependent on Roxy-specific hardware) are f
 
 ## Setup Information
 
-For information on how to hook up other vendor's devices to the Roxy, head over to [Devices](Devices.md).
+For information on how to hook up other vendor's devices to the Roxy, head over to [[Devices]].
