@@ -16,13 +16,15 @@ Roxy provides additional features above the stock Yuancon board, such as:
 * Native support for EAC and Infinitas
 * Programmable debounce for switches
 * Remap any input to a keyboard button
+* Playstation Support (Pop'n and IIDX currently)
 * ...And more! Firmware is in active development.
 
 ### Yuancon Compatibility
 
 #### SDVX
 
-All SDVX models should be compatible without issue.
+Roxy v1.1 fully supports all SDVX models prior to Gen 12 (June 2021).  
+Roxy v1.1 **does** support the buttons and knobs on Gen 12, but  **does not** support all RGB LEDs. In addition, only two mounting holes will line up.
 
 #### IIDX
 
