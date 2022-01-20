@@ -10,5 +10,12 @@ Currently supported:
 Roxy Tool gives you the option to configure any button port for controlling the SVRE9 LED bars.  
 Best practice is to remove the pins out of the existing connector, and re-insert them into a JST-XH 4 pin header.
 
-The correct wiring is shown below:  
+### Roxy Wiring
+
+The correct wiring for Roxy is shown below:  
 [[/images/svre9_to_roxy_wire.jpg]]
+
+### arcin Wiring
+
+The corrent wiring for arcin is shown below:  
+[[/images/svre9_to_arcin_wire.jpg]]
